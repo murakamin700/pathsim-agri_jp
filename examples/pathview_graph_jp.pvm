@@ -1,0 +1,338 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "created": "2026-10-20T06:39:33.660Z",
+    "modified": "2026-10-20T06:39:33.660Z",
+    "name": "pathview_graph_jp",
+    "pathsimVersion": "0.22.2"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "0e19555c-6298-47c9-a7a5-bfa542cbb0b8",
+        "type": "気象情報",
+        "name": "気象情報",
+        "position": {
+          "x": 470,
+          "y": 260
+        },
+        "inputs": [],
+        "outputs": [
+          {
+            "id": "0e19555c-6298-47c9-a7a5-bfa542cbb0b8-output-0",
+            "nodeId": "0e19555c-6298-47c9-a7a5-bfa542cbb0b8",
+            "name": "Tmean",
+            "direction": "output",
+            "index": 0,
+            "color": "#969696"
+          },
+          {
+            "id": "0e19555c-6298-47c9-a7a5-bfa542cbb0b8-output-1",
+            "nodeId": "0e19555c-6298-47c9-a7a5-bfa542cbb0b8",
+            "name": "Rad",
+            "direction": "output",
+            "index": 1,
+            "color": "#969696"
+          }
+        ],
+        "params": {}
+      },
+      {
+        "id": "37abfd0d-464b-4a6d-9494-e7e128c919af",
+        "type": "Scope",
+        "name": "Scope",
+        "position": {
+          "x": 950,
+          "y": 180
+        },
+        "inputs": [
+          {
+            "id": "37abfd0d-464b-4a6d-9494-e7e128c919af-input-0",
+            "nodeId": "37abfd0d-464b-4a6d-9494-e7e128c919af",
+            "name": "in 0",
+            "direction": "input",
+            "index": 0,
+            "color": "#969696"
+          }
+        ],
+        "outputs": [],
+        "params": {
+          "sampling_period": "1"
+        }
+      },
+      {
+        "id": "f66776a5-da96-434d-9b79-916f523c1b37",
+        "type": "気温ステージ",
+        "name": "気温ステージ",
+        "position": {
+          "x": 590,
+          "y": 220
+        },
+        "inputs": [
+          {
+            "id": "f66776a5-da96-434d-9b79-916f523c1b37-input-0",
+            "nodeId": "f66776a5-da96-434d-9b79-916f523c1b37",
+            "name": "Tmean",
+            "direction": "input",
+            "index": 0,
+            "color": "#969696"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "f66776a5-da96-434d-9b79-916f523c1b37-output-0",
+            "nodeId": "f66776a5-da96-434d-9b79-916f523c1b37",
+            "name": "DVS",
+            "direction": "output",
+            "index": 0,
+            "color": "#969696"
+          },
+          {
+            "id": "f66776a5-da96-434d-9b79-916f523c1b37-output-1",
+            "nodeId": "f66776a5-da96-434d-9b79-916f523c1b37",
+            "name": "dDVS",
+            "direction": "output",
+            "index": 1,
+            "color": "#969696"
+          },
+          {
+            "id": "f66776a5-da96-434d-9b79-916f523c1b37-output-2",
+            "nodeId": "f66776a5-da96-434d-9b79-916f523c1b37",
+            "name": "GDD",
+            "direction": "output",
+            "index": 2,
+            "color": "#969696"
+          }
+        ],
+        "params": {}
+      },
+      {
+        "id": "159137ad-575d-4605-bed5-0d73296c8063",
+        "type": "収量",
+        "name": "収量",
+        "position": {
+          "x": 840,
+          "y": 170
+        },
+        "inputs": [
+          {
+            "id": "159137ad-575d-4605-bed5-0d73296c8063-input-0",
+            "nodeId": "159137ad-575d-4605-bed5-0d73296c8063",
+            "name": "DVS",
+            "direction": "input",
+            "index": 0,
+            "color": "#969696"
+          },
+          {
+            "id": "159137ad-575d-4605-bed5-0d73296c8063-input-1",
+            "nodeId": "159137ad-575d-4605-bed5-0d73296c8063",
+            "name": "APAR",
+            "direction": "input",
+            "index": 1,
+            "color": "#969696"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "159137ad-575d-4605-bed5-0d73296c8063-output-0",
+            "nodeId": "159137ad-575d-4605-bed5-0d73296c8063",
+            "name": "HI",
+            "direction": "output",
+            "index": 0,
+            "color": "#969696"
+          },
+          {
+            "id": "159137ad-575d-4605-bed5-0d73296c8063-output-1",
+            "nodeId": "159137ad-575d-4605-bed5-0d73296c8063",
+            "name": "Yield",
+            "direction": "output",
+            "index": 1,
+            "color": "#969696"
+          }
+        ],
+        "params": {}
+      },
+      {
+        "id": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9",
+        "type": "有効放射",
+        "name": "有効放射",
+        "position": {
+          "x": 850,
+          "y": 280
+        },
+        "inputs": [
+          {
+            "id": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9-input-0",
+            "nodeId": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9",
+            "name": "LAI",
+            "direction": "input",
+            "index": 0,
+            "color": "#969696"
+          },
+          {
+            "id": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9-input-1",
+            "nodeId": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9",
+            "name": "SolarRad",
+            "direction": "input",
+            "index": 1,
+            "color": "#969696"
+          },
+          {
+            "id": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9-input-2",
+            "nodeId": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9",
+            "name": "Coef",
+            "direction": "input",
+            "index": 2,
+            "color": "#969696"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9-output-0",
+            "nodeId": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9",
+            "name": "APAR",
+            "direction": "output",
+            "index": 0,
+            "color": "#969696"
+          },
+          {
+            "id": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9-output-1",
+            "nodeId": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9",
+            "name": "fIPAR",
+            "direction": "output",
+            "index": 1,
+            "color": "#969696"
+          }
+        ],
+        "params": {}
+      },
+      {
+        "id": "fa06bd21-612b-41c1-aecc-683f99e9c5b2",
+        "type": "葉面積指数",
+        "name": "葉面積指数",
+        "position": {
+          "x": 710,
+          "y": 230
+        },
+        "inputs": [
+          {
+            "id": "fa06bd21-612b-41c1-aecc-683f99e9c5b2-input-0",
+            "nodeId": "fa06bd21-612b-41c1-aecc-683f99e9c5b2",
+            "name": "DVS",
+            "direction": "input",
+            "index": 0,
+            "color": "#969696"
+          },
+          {
+            "id": "fa06bd21-612b-41c1-aecc-683f99e9c5b2-input-1",
+            "nodeId": "fa06bd21-612b-41c1-aecc-683f99e9c5b2",
+            "name": "dDVS",
+            "direction": "input",
+            "index": 1,
+            "color": "#969696"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "fa06bd21-612b-41c1-aecc-683f99e9c5b2-output-0",
+            "nodeId": "fa06bd21-612b-41c1-aecc-683f99e9c5b2",
+            "name": "LAI",
+            "direction": "output",
+            "index": 0,
+            "color": "#969696"
+          }
+        ],
+        "params": {}
+      }
+    ],
+    "connections": [
+      {
+        "id": "418ecbad-8144-40b2-bab3-10fe40761e50",
+        "sourceNodeId": "0e19555c-6298-47c9-a7a5-bfa542cbb0b8",
+        "sourcePortIndex": 0,
+        "targetNodeId": "f66776a5-da96-434d-9b79-916f523c1b37",
+        "targetPortIndex": 0
+      },
+      {
+        "id": "998195eb-c4b3-40a1-974c-5e5e049299a1",
+        "sourceNodeId": "f66776a5-da96-434d-9b79-916f523c1b37",
+        "sourcePortIndex": 0,
+        "targetNodeId": "fa06bd21-612b-41c1-aecc-683f99e9c5b2",
+        "targetPortIndex": 0
+      },
+      {
+        "id": "019be06a-ef21-42fc-addc-76bbc4c718d3",
+        "sourceNodeId": "f66776a5-da96-434d-9b79-916f523c1b37",
+        "sourcePortIndex": 1,
+        "targetNodeId": "fa06bd21-612b-41c1-aecc-683f99e9c5b2",
+        "targetPortIndex": 1
+      },
+      {
+        "id": "a3db498b-dfc6-4438-b582-d90b0cd6729d",
+        "sourceNodeId": "f66776a5-da96-434d-9b79-916f523c1b37",
+        "sourcePortIndex": 0,
+        "targetNodeId": "159137ad-575d-4605-bed5-0d73296c8063",
+        "targetPortIndex": 0
+      },
+      {
+        "id": "22e41d4d-b023-4b7a-ad45-ceb548ede977",
+        "sourceNodeId": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9",
+        "sourcePortIndex": 0,
+        "targetNodeId": "159137ad-575d-4605-bed5-0d73296c8063",
+        "targetPortIndex": 1
+      },
+      {
+        "id": "234d2744-4095-49a6-8d21-06ef2726ce7c",
+        "sourceNodeId": "fa06bd21-612b-41c1-aecc-683f99e9c5b2",
+        "sourcePortIndex": 0,
+        "targetNodeId": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9",
+        "targetPortIndex": 0
+      },
+      {
+        "id": "993a312a-151e-4bd4-beb2-45c62225e89f",
+        "sourceNodeId": "0e19555c-6298-47c9-a7a5-bfa542cbb0b8",
+        "sourcePortIndex": 1,
+        "targetNodeId": "6daa0876-048a-46c4-b2e1-178f5a3d9ec9",
+        "targetPortIndex": 1
+      },
+      {
+        "id": "1e5ea23e-a7cf-4fce-98e8-97c70cb8360d",
+        "sourceNodeId": "159137ad-575d-4605-bed5-0d73296c8063",
+        "sourcePortIndex": 1,
+        "targetNodeId": "37abfd0d-464b-4a6d-9494-e7e128c919af",
+        "targetPortIndex": 0
+      }
+    ],
+    "annotations": []
+  },
+  "events": [],
+  "codeContext": {
+    "code": ""
+  },
+  "simulationSettings": {
+    "duration": "150",
+    "dt": "1",
+    "solver": "SSPRK22",
+    "adaptive": true,
+    "atol": null,
+    "rtol": null,
+    "ftol": null,
+    "dt_min": null,
+    "dt_max": null,
+    "ghostTraces": 0,
+    "plotResults": true
+  },
+  "requiredToolboxes": [
+    {
+      "id": "inline:15tcv8a",
+      "displayName": "pathsim_agri_jp",
+      "source": {
+        "type": "inline",
+        "filename": "pathsim_agri_jp.py",
+        "code": "from pathsim.blocks import Block\nimport numpy as np\nimport pandas as pd\n# =========================\n#  weatherSource\n# =========================\nclass 気象情報(Block):\n    \"\"\"\n```text\nReads an arbitrary weather CSV file, extracts the data within the specified start_date–end_date range,\nand outputs the corresponding weather values by converting the simulation time t into a day index.\n- Solver-independent (table-based implementation)\n  -> Overrides update(t) and returns cached values for the same day\n     (weather data is updated only once per day).\n- Supports arbitrary start and end dates (harvest date)\n  start_date : the first available data date on or after the specified date.\n  end_date   : the last available data date on or before the specified date.\n- After the end date is reached, the output is clamped to the final day's values\n  and continues to return them indefinitely (useful for keeping weather conditions\n  fixed after the harvest date).\n```\n    \"\"\"\n    category = \"Agri-block\"\n    label = \"気象情報\"\n    def __init__(\n        self,\n        filepath: str = \"met_data_2021s.csv\",\n        start_date: str = \"2021-05-01\",\n        end_date: str = \"2021-09-30\",\n        # CSV filesettings\n        header: int = 1,\n        encoding: str = \"utf-8-sig\",\n        date_column: str = \"Date\",\n        tmean_column: str = \"Tmean\",\n        rad_column: str = \"SolarRad\",\n        # time→date transform\n        time_unit_days: float = 1.0,\n        # Behavior After the End Date\n        clamp_after_end: bool = True,\n    ):\n        super().__init__()\n        self._n_in_max = 0\n        self._n_out_max = 2  # Tmean, Rad\n        self.time_unit_days = float(time_unit_days)\n        self.clamp_after_end = bool(clamp_after_end)\n\n        # ---------- loading# a  CSV file ----------\n        df = pd.read_csv(filepath, header=header, encoding=encoding, engine=\"python\")\n        df.columns = df.columns.astype(str).str.strip().str.replace(\"\\ufeff\", \"\", regex=False)\n\n        # Handling variations in column names\n        rename_map = {\n            \"Tmean(℃)\": \"Tmean\", \"Tmean(°C)\": \"Tmean\",\n            \"SolarRad(MJ/m2/day)\": \"SolarRad\",\n            \"SolarRad(MJ/㎡/day)\": \"SolarRad\",\n            \"Rad\": \"SolarRad\",\n        }\n        df = df.rename(columns={k: v for k, v in rename_map.items() if k in df.columns})\n\n        # Maps user-specified column names to the internal standard column names.\n        # If the specified column does not exist, search for a matching column from common candidates.\n        def pick_col(cand):\n            for c in cand:\n                if c in df.columns:\n                    return c\n            raise ValueError(\"Column not found.Column candidates={cand}, columns={df.columns.tolist()}\")\n\n        date_col = pick_col([date_column, \"Date\", \"date\"])\n        tmean_col = pick_col([tmean_column, \"Tmean\"])\n        rad_col  = pick_col([rad_column, \"SolarRad\", \"Rad\"])\n\n        # Date Parsing\n        df[date_col] = pd.to_datetime(df[date_col], errors=\"coerce\")\n        if df[date_col].isna().all():\n            raise ValueError(f\"{date_col} is failed to parse as a date. Please check the format of the date column.\")\n\n        # Numerical substitution\n        df[tmean_col] = pd.to_numeric(df[tmean_col], errors=\"coerce\")\n        df[rad_col]  = pd.to_numeric(df[rad_col], errors=\"coerce\")\n\n        # ---------- Extract Period (Using \"Next/Previous\" Approach) ----------\n        sd = pd.to_datetime(start_date, errors=\"coerce\")\n        ed = pd.to_datetime(end_date, errors=\"coerce\")\n        if pd.isna(sd) or pd.isna(ed):\n            raise ValueError(f\"start_date/end_date is failed to parse.: {start_date}, {end_date}\")\n        dates = df[date_col].to_numpy()\n\n        start_candidates = np.flatnonzero(dates >= sd.to_datetime64())\n        end_candidates   = np.flatnonzero(dates <= ed.to_datetime64())\n        if start_candidates.size == 0:\n            raise ValueError(f\"start_date={start_date} is out of the data range.\")\n        if end_candidates.size == 0:\n            raise ValueError(f\"end_date={end_date} is out of the data range.\")\n\n        pos_start = int(start_candidates[0])\n        pos_end   = int(end_candidates[-1])\n        if pos_end < pos_start:\n            raise ValueError(f\"the period is invalid（start_date > end_date）: {start_date} .. {end_date}\")\n\n        df = df.iloc[pos_start:pos_end + 1].reset_index(drop=True)\n\n        # ---------- table ----------\n        self._Tmean = df[tmean_col].astype(float).to_numpy()\n        self._Rad  = df[rad_col].astype(float).to_numpy()\n        self._n = len(df)\n\n        # cache（Prevention of Reloading the Same Date）\n        self._current_day = None\n        self._cache = np.zeros(3, dtype=float)\n\n    # Block.reset() is called to initialize inputs/outputs (PathSim standard)\n    def reset(self):\n        super().reset()\n        self._current_day = None\n        self._cache[:] = 0.0\n\n    # Notice：stateless block call update(t), so we use \"t\"\n    def update(self, t):\n        # t → day（Handles floating-point variations）\n        if self.time_unit_days <= 0:\n            day = int(round(t))\n        else:\n            day = int(round(float(t) / self.time_unit_days))\n\n        if day < 0:\n            day = 0\n        if day >= self._n:\n            if self.clamp_after_end:\n                day = self._n - 1\n            else:\n                # Configure the post-completion values ​​at this line.\n                day = self._n - 1\n\n        # Do not recalculate if the date is the same.\n        if self._current_day == day:\n            self.outputs.update_from_array(self._cache)\n            return 0.0\n\n        self._cache = np.array([self._Tmean[day], self._Rad[day]], dtype=float)\n        self._current_day = day\n        self.outputs.update_from_array(self._cache)\n        return 0.0\n\n    @classmethod\n    def info(cls):\n        # List the parameters to be displayed on the input screen of pathview.\n        return {\n            \"type\": cls.__name__,\n            \"description\": \"Weather source (CSV + start/end date, solver-independent table)\",\n            \"input_port_labels\": {},\n            \"output_port_labels\": {\"Tmean\": 0, \"Rad\": 1},\n            \"parameters\": {\n                \"filepath\": \"met_data_2021s.csv\",\n                \"start_date\": \"2021-05-01\",\n                \"end_date\": \"2021-09-30\",\n                \"header\": 1,\n                \"encoding\": \"utf-8-sig\",\n                \"time_unit_days\": 1.0,\n                \"clamp_after_end\": True,\n            },\n        }\n\n\n# =========================\n# GDD_DVS\n# =========================\n\nclass 気温ステージ(Block):\n    category = \"Agri-block\"\n    label = \"気象ステージ\"\n    def __init__(self, Tbase=10.0, Tmax_cap=35.0, GDD1=1000.0, GDD2=800.0):\n        super().__init__()\n        self._n_in_max = 1\n        self._n_out_max = 3\n        self.Tbase = float(Tbase)\n        self.Tmax_cap = float(Tmax_cap)\n        self.GDD1 = float(GDD1)\n        self.GDD2 = float(GDD2)\n        self._last_day = None\n        self._cum = 0.0\n        self._cache = np.zeros(3, dtype=float)\n        # Reset DVS\n        self._dvs_prev = 0.0\n\n    def reset(self):\n        super().reset()\n        self._last_day = None\n        self._cum = 0.0\n        self._dvs_prev = 0.0\n        self._cache[:] = 0.0\n\n    def update(self, t):\n\n        u = self.inputs.to_array()\n        Tmean = float(u[0])\n        day = int(np.floor(t + 1e-9))\n\n        #If it is the same day, the cached value is returned.\n        if self._last_day == day:\n            self.outputs.update_from_array(self._cache)\n            return 0.0\n\n        Tmean = min(Tmean, self.Tmax_cap)\n        gdd = max(0.0, Tmean - self.Tbase)\n\n        if self._last_day is None:\n            self._cum = gdd\n        elif day > self._last_day:\n            self._cum += gdd\n\n        # --- DVS ---\n        if self._cum < self.GDD1:\n            dvs = self._cum / self.GDD1\n        else:\n            dvs = 1.0 + (self._cum - self.GDD1) / self.GDD2\n        # --- DVS ---\n        ddvs = dvs - self._dvs_prev\n        # Avoiding errors with negative numbers\n        if ddvs < 0.0:\n            ddvs = 0.0\n\n        # Data update\n        self._dvs_prev = dvs\n        self._cache = np.array([dvs, ddvs, self._cum], dtype=float)\n        self._last_day = day\n        self.outputs.update_from_array(self._cache)\n        return 0.0\n\n    @classmethod\n    def info(cls):\n        return {\n            \"type\": cls.__name__,\n            \"description\": \"GDD and DVS (table-based, solver-independent)\",\n            \"input_port_labels\": {\"Tmean\": 0},\n            \"output_port_labels\": {\"DVS\": 0, \"dDVS\": 1, \"GDD\": 2},\n            \"parameters\": {\"Tbase\": 10.0, \"Tmax_cap\": 35.0, \"GDD1\": 1000.0, \"GDD2\": 800.0},\n        }\n\n          \n# =========================\n# LAI\n# =========================\nclass 葉面積指数(Block):\n    category = \"Agri-block\"\n    label = \"葉面積指数(LAI)\"\n\n    def __init__(self, LAI_max=5.0, a=10.0, b=0.6, rsen=0.5):\n        super().__init__()\n        self._n_in_max = 2   # ★ DVS と ΔDVS\n        self._n_out_max = 1\n\n        self.LAI_max = float(LAI_max)\n        self.a = float(a)\n        self.b = float(b)\n        self.rsen = float(rsen)\n        self.lai_prev = 0.0   # ★ Keep status\n\n        def _op(u, t=0.0):\n            dvs = float(u[0])\n            ddvs = max(0.0, float(u[1]))\n\n            # --- Growth stage ---\n            if dvs < 1.0:\n                lai = self.LAI_max / (1.0 + np.exp(-self.a * (dvs - self.b)))\n\n            # --- Mature stage ---\n            elif dvs < 2.0:\n                lai = self.lai_prev * np.exp(-self.rsen * ddvs)\n            else :\n                lai = 0\n            # Avoiding errors with negative numbers\n            lai = max(0.0, min(self.LAI_max, lai))\n\n            self.lai_prev = lai\n\n            return float(lai)\n\n        def _reset():\n            self.lai_prev = 0.0\n        \n        _op.reset = _reset\n        self.op_alg = _op\n\n    @classmethod\n    def info(cls):\n        return {\n            \"type\": cls.__name__,\n            \"description\": \"LAI with growth + senescence (ΔDVS-based)\",\n            \"input_port_labels\": {\n                \"DVS\": 0,\n                \"dDVS\": 1\n            },\n            \"output_port_labels\": {\n                \"LAI\": 0\n            },\n            \"parameters\": {\n                \"LAI_max\": 5.0,\n                \"a\": 10.0,\n                \"b\": 0.6,\n                \"rsen\": 0.5\n            }\n        }\n\n\n\n\n# =========================\n# APAR\n# =========================\nclass 有効放射(Block):\n    \"\"\"\n    APAR Calculation block\n\n    Model:\n        fIPAR = 1 - exp(-k × LAI)\n        APAR  = PARfrac × SolarRad × fIPAR\n\n    ※ PARfrac = 0.48（Global solar radiation → PAR transform）\n    \"\"\"\n\n    category = \"Agri-block\"\n    label = \"有効放射\"\n\n    def __init__(self, k=0.6, PARfrac=0.48):\n        super().__init__()\n        self._n_in_max = 3\n        self._n_out_max = 2\n        self.k = float(k)\n        self.PARfrac = float(PARfrac)\n\n        def _op(u, t=0.0):\n            lai = max(0.0, float(u[0]))\n            rad = max(0.0, float(u[1]))\n            if len(u) < 3 or u[2] is None or np.isnan(u[2]):\n                Coef = 1.0\n            else:\n                Coef = float(u[2]) \n            \n            # --- Light absorption rate\n            fipar = 1.0 - np.exp(-self.k * lai)\n\n            # --- Conversion to apar\n            apar = self.PARfrac * rad * fipar * Coef\n\n            return np.array([apar, fipar], dtype=float)\n\n        _op.reset = lambda: None\n        self.op_alg = _op\n\n    @classmethod\n    def info(cls):\n        return {\n            \"type\": cls.__name__,\n            \"description\": \"APAR from LAI and Solar radiation (with PAR conversion)\",\n            \"input_port_labels\": {\n                \"LAI\": 0,\n                \"SolarRad\": 1,\n                \"Coef\": 2\n            },\n            \"output_port_labels\": {\n                \"APAR\": 0,\n                \"fIPAR\": 1                               \n            },\n            \"parameters\": {\n                \"k\": 0.6,\n                \"PARfrac\": 0.48\n            }\n        }\n\n# =========================\n# Sim_Yield\n# =========================\nclass 収量(Block):\n    category = \"Agri-block\"\n    label = \"収量\"\n    def __init__(self, HI_max=0.5, kHI=15.0, dHI=1.4, Epar=3.5 ):\n        super().__init__()\n        self._n_in_max = 2\n        self._n_out_max = 2\n        self._cache = np.zeros(2)\n        self.HI_max = float(HI_max)\n        self.kHI = float(kHI)\n        self.dHI = float(dHI)\n        self.Epar = float(Epar) \n        self._current_day = -1\n        self._B = 0.0\n    def reset(self):\n        super().reset()\n        self._current_day = -1\n        self._B = 0.0\n        self._cache[:] = 0.0\n    def update(self, t):\n        dvs = float(self.inputs.to_array()[0])\n        apar = float(self.inputs.to_array()[1])\n        # Set date\n        day = int(round(t))   # ← Change float to round\n        \n        if day == self._current_day:\n            self.outputs.update_from_array(self._cache)\n            return 0.0\n        # If it is the same day, the cached value is returned.\n        dB = self.Epar * apar\n        self._B += dB\n        if dvs < 1.0:\n           hi = 0.0\n        else:\n           hi = self.HI_max / (1.0 + np.exp(-self.kHI * (dvs - self.dHI)))\n        # --- Yield\n        yield_val = self._B * hi\n        self._cache = np.array([dvs, yield_val], dtype=float)\n        self._current_day = day\n        self.outputs.update_from_array(self._cache)\n        return 0.0\n    @classmethod\n    def info(cls):\n        return {\n            \"type\": cls.__name__,\n            \"description\": \"Harvest index and yield\",\n            \"input_port_labels\": {\n               \"DVS\": 0,\n                \"APAR\": 1\n            },\n            \"output_port_labels\": {\n                \"HI\": 0,\n                \"Yield\": 1\n            },\n            \"parameters\": {\n                \"HI_max\": 0.5,\n                \"kHI\": 15.0, \n                \"dHI\": 1.4,\n                \"Epar\": 3.5\n            }\n        }\n    "
+      },
+      "importPath": "pathview_inline_pathsim_agri_jp",
+      "installedVersion": null
+    }
+  ]
+}

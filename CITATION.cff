@@ -1,0 +1,49 @@
+
+cff-version: 1.2.0
+title: pathsim-agri
+message: >
+  If you use pathsim-agri in your research,
+  please cite this repository using the metadata below.
+
+type: software
+
+authors:
+  - family-names: Murakami
+    given-names: Noriyuki
+
+repository-code: https://github.com/murakamin700/pathsim-agri
+
+license: MIT
+
+version: 1.0.0
+
+date-released: 2026-07-08
+
+keywords:
+  - crop model
+  - crop growth simulation
+  - rice
+  - agriculture
+  - phenology
+  - GDD
+  - DVS
+  - LAI
+  - APAR
+  - PathSim
+  - PathView
+
+abstract: >
+  pathsim-agri is a crop growth simulation toolbox for PathSim
+  and PathView. The toolbox provides modular blocks for
+  weather input, phenological development (GDD/DVS),
+  canopy development (LAI), radiation interception (APAR),
+  and yield prediction.
+
+preferred-citation:
+  type: software
+  authors:
+    - family-names: Murakami
+      given-names: Noriyuki
+  title: pathsim-agri
+  version: 1.0.0
+  year: 2026
