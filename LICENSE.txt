@@ -1,21 +1,27 @@
-MIT License
+PathSim-Agri 著作権・利用許諾に関する表示
 
-Copyright (c) 2024 Milan Rother
+Copyright (c) 2026 National Agriculture and Food Research Organization (NARO)
+（国立研究開発法人農業・食品産業技術総合研究機構）
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+無断利用を許諾するものではありません（All rights reserved）。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+第1条（本プログラムの位置付け）
+PathSim-Agriは、PathSimを外部依存ライブラリとして利用し、そのクラスをインポート・継承することにより開発された独立のPythonパッケージです。本プロジェクトにはPathSim本体のソースコードを同梱していません。
+PathSim-Agri独自のソースコードは、現時点ではMITライセンスその他のオープンソースライセンスに基づき公開・提供されていません。本表示のみをもって、PathSim-Agriの使用、複製、改変、頒布、再許諾、販売その他の利用を許諾するものではありません。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+第2条（利用許諾）
+PathSim-Agriの使用、アクセス、複製、改変、頒布又は商用利用等については、農研機構が別途承認する条件に従い、必要な許諾を受けるものとします。
+個々の生産者が自ら行う学習又は営農活動のための利用については、必要な承認を前提として無償提供を検討する場合があります。また、特定の共同開発者による開発・評価目的の利用についても、別途承認された条件に従うものとします。GitHubの非公開リポジトリへのアクセス権限の付与は、それ自体で第三者への再配布や商用利用を許諾するものではありません。
+第三者への再配布、有料サービスへの組込み、法人その他の組織による事業利用については、別途の許諾を要し、有償となる場合があります。本表示によってこれらの利用を許諾するものではありません。
+
+第3条（外部依存ライブラリPathSim）
+PathSimはMilan Rother氏が開発し、MITライセンスに基づいて提供されている別個のプロジェクトです。PathSimの利用には同ライセンスの条件が適用されます。PathSimのMITライセンスは、PathSim-Agri独自のソースコードに自動的に適用されるものではありません。
+PathSimのライセンス：
+https://github.com/pathsim/pathsim/blob/master/LICENSE.txt
+
+第4条（将来の公開）
+農研機構は、必要な権利関係の確認及び正式な承認を経たうえで、将来PathSim-Agriをオープンソースライセンスにより公開することを検討する場合があります。本表示は、そのような公開又は利用許諾を約束するものではありません。
+第5条（保証及び責任）
+別途締結する利用許諾契約に明示的な定めがある場合を除き、適用法令で認められる範囲において、本プログラムは現状有姿で提供され、特定目的への適合性等について保証するものではありません。責任及びサポート義務の有無・範囲は、適用される契約及び法令に従います。
+【重要】本書は知的財産担当部署との協議用の案であり、農研機構が承認した正式な利用許諾条件ではありません。第三者にコードを提供する前に、著作権の帰属、許諾条件及び必要な承認手続を確認してください。
+
