@@ -103,9 +103,9 @@ pip install -r requirements.txt
 ## 参考資料
 
 以下のファイルをご参照下さい:
-- [tutorial](./docs/tutorial_jp.md)
-- [block_reference](./docs/block_reference_jp.md)
-- [theory](./docs/theory_jp.md)
+- [tutorial](./docs/tutorial_ja.md)
+- [block_reference](./docs/block_reference_ja.md)
+- [theory](./docs/theory_ja.md)
 
 
 ### PathViewのモデルを開く
