@@ -25,7 +25,7 @@ PathSim-Agriは、次の用途を目的として設計されています。
 
 ## ワークフロー
 
-![alt text](docs\images\workflow.png)
+![alt text](docs/images/workflow.png)
 
 標準的な作物生育シミュレーションの流れは次のとおりです。
 
