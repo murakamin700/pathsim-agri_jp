@@ -166,7 +166,7 @@ APARに基づいてバイオマスの蓄積量を推定します。
 
 バイオマスと収穫指数の関係から最終収量を算出します。
 
-詳細は、[`docs/theory_jp.md`](docs/theory.md)を参照してください。
+詳細は、[`docs/theory_ja.md`](docs/theory.md)を参照してください。
 
 ## 入力データ
 
@@ -202,9 +202,9 @@ examples/
 
 ```text
 docs/
-├── tutorial_jp.md
-├── theory_jp.md
-└── block_reference_jp.md
+├── tutorial_ja.md
+├── theory_ja.md
+└── block_reference_ja.md
 ```
 
 ### チュートリアル
