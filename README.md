@@ -263,7 +263,7 @@ Milan Rother氏が開発したPathSimは、PathSim-Agriとは別のプロジェ�
 PathSim-Agriについては、必要な権利関係の整理と農研機構の承認を経たうえで、将来的にMITライセンス等によるオープンソース公開を検討する可能性があります。PathSim-Agri固有のライセンスが正式に決定・提示されるまでは、PathSim本体のMITライセンスをPathSim-Agri独自部分の利用・再配布の許諾と解釈しないでください。
 
 MIT License  
-詳細は、[`LICENSE.txt`](LICENSE)ファイルを参照してください。
+詳細は、[`LICENSE`](LICENSE.txt)ファイルを参照してください。
 
 ## 謝辞
 
