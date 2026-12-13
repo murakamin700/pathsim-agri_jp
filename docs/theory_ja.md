@@ -296,6 +296,6 @@ $$
 
 ## 図1 モデル構造
 
-![PathSim-Agriのモデル構造](images\workflow.png)
+![PathSim-Agriのモデル構造](images/workflow.png)
 
 *PathViewに実装したpathsim-agri_jp作物生育モデルのワークフロー構造。*
